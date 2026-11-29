@@ -16,7 +16,7 @@
     "@aauth/mcp-server": "^1.0.0",
     "@keycardai/mcp": "^0.11.1",
     "@keycardai/oauth": "^0.20.0",
-    "@modelcontextprotocol/sdk": "^1.12.1",
+    "@modelcontextprotocol/sdk": "^1.32.0",
     "jose": "^6.0.11",
     "uuid": "^11.1.0",
     "zod": "^3.25.67"
